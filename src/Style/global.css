@@ -1,0 +1,170 @@
+*{
+    padding:0px;
+    margin:0px;
+}
+
+.container{
+    height:90px;
+    border:2px solid black;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: black;
+    border-radius: 5px;
+}
+
+.left{
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+    margin-left:40px;
+}
+
+.right{
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+    color:white;
+}
+
+.right>div{
+    margin:20px;
+}
+.home{
+    font-size: 27px;
+    font-weight: bolder;
+}
+
+.box{
+
+    display:flex;
+    justify-content: space-evenly;
+    align-items: center;
+}
+
+.container1{
+    border:2px solid rgb(255, 248, 248);
+    height:550px;
+    width:500px;
+    margin-top:70px;
+    border-radius: 20px;
+    box-shadow: 10px 10px 20px rgb(116, 114, 114);
+  
+}
+
+.container2{
+    border:2px solid rgb(255, 245, 245);
+    height:550px;
+    width:500px;
+    margin-top:70px;
+    border-radius: 20px;
+    box-shadow: 10px 10px 20px rgb(126, 125, 125);
+}
+
+.container2>h3{
+    margin-left:40px;
+    margin-top:40px;
+}
+
+.container1>h3{
+    margin-left:40px;
+}
+
+.btn{
+    display: flex;
+    justify-content: space-evenly;
+    align-self: center;
+}
+
+.incre{
+    height:40px;
+    width:40px;
+    color:white;
+    background-color: black;
+    font-size: 20px;
+    margin-top:20px;
+    border-radius: 10px;
+    margin-left:20px;
+}
+.decre{
+    height:40px;
+    width:40px;
+    color:white;
+    background-color: black;
+    font-size: 20px;
+    margin-top:20px;
+    border-radius: 10px;
+}
+
+.count{
+    margin-top:20px;
+    font-size:30px;
+}
+
+#phone-img{
+    margin-left:30px;
+}
+
+.price{
+    margin-top:130px;
+    margin-left:150px;
+    font-size:20px;
+}
+
+#buy-btn{
+    margin-top:20px;
+    height:30px;
+    width:150px;
+    background-color: black;
+    color:white;
+    font-size:20px;
+    border-radius:20px;
+    font-family: bold;
+    border:1px solid white;
+    font-style: bold;
+    font-weight: bolder;
+}
+
+#list>li{
+    margin-left:80px;
+}
+#nameprice{
+    margin-left:60px;
+    font-size:20px;
+    margin-top:100px;
+}
+.container2>h3{
+    margin-left:60px;
+    font-size:20px;
+}
+
+.notify{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height:30px;
+    width:30px;
+    border-radius:50px;
+    background-color: red;
+    color: white;
+    position:absolute;
+    top:15px;
+    left:1370px;
+    right:20px;
+}
+
+.head{
+    margin-left:100px;
+    font-size: 20px;
+}
+.shop{
+    display:flex;
+    justify-content: space-around;
+    align-items: center;
+  
+}
+
+img{
+    background: transparent;
+}
+
